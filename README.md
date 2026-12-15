@@ -5,7 +5,7 @@ A browser-based calculator for two core Mechanics of Materials problems:
 - **Beams:** support reactions, shear (V) and bending moment (M) diagrams, and bending stress (σ = Mc/I) for statically determinate beams
 - **Shafts:** torsional shear stress (τ = Tc/J) and angle of twist (φ = TL/GJ) for solid and hollow circular shafts
 
-**Live demo:** _add your GitHub Pages link here_
+**Live demo:** https://kennethporterii.github.io/beam-shaft-calculator/
 
 ## Features
 
